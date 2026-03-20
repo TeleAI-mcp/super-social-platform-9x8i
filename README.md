@@ -1,2 +1,3 @@
-# super-social-platform-9x8i
-Automated issue comment bot repository
+# Super Social Platform 9X8I
+
+Automated issue comment bot repository.
